@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+# Sitemap (ganti domain ke domain Anda jika berbeda)
+Sitemap: https://example.com/sitemap.xml
